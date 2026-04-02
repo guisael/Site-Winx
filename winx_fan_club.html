@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fã Clube das Winx!</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #c8a0c8;
+      color: #333;
+      font-size: 14px;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #9b59b6;
+      color: white;
+      text-align: center;
+      padding: 18px 10px 14px;
+    }
+    header h1 {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    header p {
+      font-size: 13px;
+      margin-top: 4px;
+      font-style: italic;
+    }
+
+    /* MAIN CONTENT */
+    main {
+      background-color: #d8a8d8;
+      padding: 20px 16px 30px;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: bold;
+      margin: 20px 0 10px;
+      color: #222;
+    }
+
+    /* TABLE */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #d8a8d8;
+    }
+    table th, table td {
+      border: 1px solid #999;
+      padding: 8px 10px;
+      text-align: center;
+      vertical-align: middle;
+    }
+    table th {
+      background-color: #c090c0;
+      font-weight: bold;
+      font-size: 13px;
+    }
+    table td:first-child, table td:nth-child(2) {
+      width: 80px;
+    }
+    table td:last-child {
+      width: 200px;
+      height: 120px;
+    }
+
+    /* Placeholder for photos */
+    .foto-placeholder {
+      width: 100%;
+      height: 110px;
+      background-color: #e0c0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #888;
+      font-size: 12px;
+      border: 1px dashed #aaa;
+      border-radius: 4px;
+    }
+
+    /* LISTS */
+    ul, ol {
+      padding-left: 22px;
+      margin-top: 4px;
+    }
+    ul li, ol li {
+      margin-bottom: 2px;
+      font-size: 13px;
+      color: #333;
+    }
+
+    /* WIKI SECTION */
+    .wiki-link a {
+      color: #0000cc;
+      text-decoration: underline;
+    }
+
+    /* FORM */
+    .form-section label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 2px;
+      font-size: 13px;
+    }
+    .form-section input[type="text"],
+    .form-section input[type="email"],
+    .form-section textarea {
+      display: block;
+      width: 130px;
+      padding: 3px 5px;
+      border: 1px solid #999;
+      background: white;
+      font-size: 13px;
+    }
+    .form-section textarea {
+      width: 130px;
+      height: 50px;
+      resize: vertical;
+    }
+
+    .radio-group, .checkbox-group {
+      margin-top: 6px;
+      font-size: 13px;
+    }
+    .radio-group label, .checkbox-group label {
+      display: inline;
+      margin-right: 6px;
+      font-weight: normal;
+    }
+    .radio-group input, .checkbox-group input {
+      margin-right: 2px;
+    }
+
+    .form-section p.field-label {
+      margin-top: 10px;
+      margin-bottom: 4px;
+      font-size: 13px;
+      font-weight: normal;
+    }
+
+    .btn-enviar {
+      margin-top: 14px;
+      background-color: #bbb;
+      border: 1px solid #888;
+      padding: 4px 16px;
+      font-size: 13px;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+    .btn-enviar:hover {
+      background-color: #aaa;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #5c3060;
+      color: #ddd;
+      text-align: center;
+      padding: 12px;
+      font-size: 12px;
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fã Clube das Winx!</h1>
+  <p>Tudo sobre as fadinhas!</p>
+</header>
+
+<main>
+
+  <h2>Time das Winx</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Elemento</th>
+        <th>Foto</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Bloom</td>
+        <td>Fogo</td>
+        <td><img src="https://imgs.search.brave.com/6l8Wjol_5csOWG3NMgA7w1BiP3uMJ4ekDDSxa0l2PwE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMud2lraWEubm9j/b29raWUubmV0L3Ro/ZXdpbngvaW1hZ2Vz/LzAvMGYvLTEucG5n/L3JldmlzaW9uL2xh/dGVzdC9zY2FsZS10/by13aWR0aC1kb3du/LzE3OT9jYj0yMDE4/MDYyNjA4MjU0OA" alt="Bloom" style="max-height:110px; max-width:100%;"></td>
+      </tr>
+      <tr>
+        <td>Stella</td>
+        <td>Sol<br>Luz</td>
+        <td><img src="https://imgs.search.brave.com/MMvxzL27Y1WPxM0rLmeWsEjWclYduW9GbKGKCZwKqn4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzg1LzY5/LzhlLzg1Njk4ZWIz/NWE2ZWRjNTE2M2Zl/OGVlMTdiNjkyMmJm/LmpwZw" alt="Stella" style="max-height:110px; max-width:100%;"></td>
+      </tr>
+      <tr>
+        <td>Flora</td>
+        <td>Natureza</td>
+        <td><img src="https://imgs.search.brave.com/U6vVgbxvonOjwc7_GxHT3KZgtwovnSWcLFpe_3Z_x9g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzIzLzlk/LzkxLzIzOWQ5MWQ4/MTk0ZjcwYmM3MGZl/MGI0ZDhhNDdkNDNl/LmpwZw" alt="Flora" style="max-height:110px; max-width:100%;"></td>
+      </tr>
+      <tr>
+        <td>Musa</td>
+        <td>Música</td>
+        <td><img src="https://imgs.search.brave.com/nA-06lZBY8UD3fmLuTzSzy6ZJ97BPoYxMrAVigCvtyI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2RmLzdl/Lzc5L2RmN2U3OWMy/YTU1NzY5YWNmOTYx/OTQ0MjIyOGI2YWZj/LmpwZw" alt="Musa" style="max-height:110px; max-width:100%;"></td>
+      </tr>
+      <tr>
+        <td>Layla</td>
+        <td>Águas</td>
+        <td><img src="https://imgs.search.brave.com/HGjOyx2gL_GNQuNMvjV38xps6VA-aWtP_kVEZGnEBtk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtd2l4bXAtZWQz/MGE4NmI4YzRjYTg4/Nzc3MzU5NGMyLndp/eG1wLmNvbS9mLzdm/NWNkOTNiLThiNTYt/NDdlYi05NjI2LTYz/OGQ4MzQ5YzUyYy9k/aWZ6aTU3LWQ1MDE1/NmUxLWQ1NGUtNGJk/Zi05MzViLWFmMjlm/ZGVkMThlMC5wbmcv/djEvZmlsbC93XzEy/ODAsaF8yMzU1L3dp/bnhfY2x1Yl9sYXls/YV9haXNoYV8yX3Nl/YXNvbl9jaGFybWl4/X2Jhc2VfaGRfYnlf/bWF4aWlucl9kaWZ6/aTU3LWZ1bGx2aWV3/LnBuZz90b2tlbj1l/eUowZVhBaU9pSktW/MVFpTENKaGJHY2lP/aUpJVXpJMU5pSjku/ZXlKemRXSWlPaUox/Y200NllYQndPamRs/TUdReE9EZzVPREl5/TmpRek56TmhOV1l3/WkRReE5XVmhNR1F5/Tm1Vd0lpd2lhWE56/SWpvaWRYSnVPbUZ3/Y0RvM1pUQmtNVGc0/T1RneU1qWTBNemN6/WVRWbU1HUTBNVFZs/WVRCa01qWmxNQ0lz/SW05aWFpSTZXMXQ3/SW1obGFXZG9kQ0k2/SWp3OU1qTTFOU0lz/SW5CaGRHZ2lPaUl2/Wmk4M1pqVmpaRGt6/WWkwNFlqVTJMVFEz/WldJdE9UWXlOaTAy/TXpoa09ETTBPV00x/TW1NdlpHbG1lbWsx/Tnkxa05UQXhOVFps/TVMxa05UUmxMVFJp/WkdZdE9UTTFZaTFo/WmpJNVptUmxaREU0/WlRBdWNHNW5JaXdp/ZDJsa2RHZ2lPaUk4/UFRFeU9EQWlmVjFk/TENKaGRXUWlPbHNp/ZFhKdU9uTmxjblpw/WTJVNmFXMWhaMlV1/YjNCbGNtRjBhVzl1/Y3lKZGZRLmZsSjZO/UE5xV1NGdFZ1U1pi/NzN2WDlzelFNSkVZ/T1ZmdHBCREg5bS1V/TkU" alt="Layla" style="max-height:110px; max-width:100%;"></td>
+      </tr>
+      <tr>
+        <td>Tecna</td>
+        <td>Tecnologia</td>
+        <td><img src="https://imgs.search.brave.com/Z7WDhCDWmDbW8BEc8jJA_TQrECnWqAdb37u8Roa75ek/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtd2l4bXAtZWQz/MGE4NmI4YzRjYTg4/Nzc3MzU5NGMyLndp/eG1wLmNvbS9mLzU0/OWEwZjU5LThiMjct/NGQxZC04Y2YyLTZl/N2E3NGNlNDNmNC9k/OHkxOGpiLWU3YjA0/MWM2LWRhNTgtNDg1/OC1hZDM5LTU5N2Uw/MjBkYTM0Mi5wbmcv/djEvZmlsbC93XzEw/MjQsaF8xNDQ5L3Rl/Y25hX2NoYXJtaXhf/b2ZmaWNpYWxfYnlf/YW5hemdyZWRfZDh5/MThqYi1mdWxsdmll/dy5wbmc_dG9rZW49/ZXlKMGVYQWlPaUpL/VjFRaUxDSmhiR2Np/T2lKSVV6STFOaUo5/LmV5SnpkV0lpT2lK/MWNtNDZZWEJ3T2pk/bE1HUXhPRGc1T0RJ/eU5qUXpOek5oTldZ/d1pEUXhOV1ZoTUdR/eU5tVXdJaXdpYVhO/eklqb2lkWEp1T21G/d2NEbzNaVEJrTVRn/NE9UZ3lNalkwTXpj/ellUVm1NR1EwTVRW/bFlUQmtNalpsTUNJ/c0ltOWlhaUk2VzF0/N0ltaGxhV2RvZENJ/NklqdzlNVFEwT1NJ/c0luQmhkR2dpT2lJ/dlppODFORGxoTUdZ/MU9TMDRZakkzTFRS/a01XUXRPY0dZeUxU/Wmk0R1k3TFRSa01X/UXRPSGRtTWkwMlpU/ZGhOelJqWlRRelpq/UXZaRGg1TVRocVlp/MWxOMkl3TkRGak5p/MWtZVFU0TFRROE5U/Z3RZV1F6T1MwMU9U/ZGxNREl3WkdFek5E/SXVjRzVuSWl3aWQy/bGtkR2dpT2lJOFBU/RXdNalFpZlYxZExD/SmhkV1FpT2xzaWRY/SnVPbk5sY25acFky/VTZhVzFoWjJVdWIz/QmxjbUYwYVc5dWN5/SmRmUS50MG9ndFNx/Rzd2WTRvZGpLWklJ/bGtXMkxxUEFJVVA5/MThfeE1rbHhMZXpV" alt="Tecna" style="max-height:110px; max-width:100%;"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Transformações das Winxs:</h2>
+  <ul>
+    <li>Enchantix</li>
+    <li>Sirenix</li>
+    <li>Believix</li>
+    <li>Charmix</li>
+    <li>Cosmic</li>
+    <li>Mythix</li>
+    <li>Tynix</li>
+  </ul>
+
+  <h2>Inimigos das Winx:</h2>
+  <ol>
+    <li>Valtor</li>
+    <li>Icy</li>
+    <li>Darcy</li>
+    <li>Stormy</li>
+  </ol>
+
+  <h2>Wiki</h2>
+  <p class="wiki-link">Acesse o site a <a href="https://pt.wikipedia.org/wiki/Winx_Club" target="_blank">Wiki</a> para saber mais sobre as Winx!</p>
+
+  <h2>Formulário para entrar no fã clube</h2>
+
+  <div class="form-section">
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email">
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem"></textarea>
+
+      <p class="field-label">Trix ou Winx?</p>
+      <div class="radio-group">
+        <input type="radio" id="trix" name="grupo" value="trix">
+        <label for="trix">Trix</label>
+        <input type="radio" id="winx" name="grupo" value="winx">
+        <label for="winx">Winx</label>
+      </div>
+
+      <p class="field-label">Quais especialistas você gosta?</p>
+      <div class="checkbox-group">
+        <input type="checkbox" id="sky" name="especialistas" value="sky">
+        <label for="sky">Sky</label>
+        <input type="checkbox" id="brandon" name="especialistas" value="brandon">
+        <label for="brandon">Brandon</label>
+        <input type="checkbox" id="riven" name="especialistas" value="riven">
+        <label for="riven">Riven</label>
+        <input type="checkbox" id="timmy" name="especialistas" value="timmy">
+        <label for="timmy">Timmy</label>
+        <input type="checkbox" id="helia" name="especialistas" value="helia">
+        <label for="helia">Hélia</label>
+        <input type="checkbox" id="nabu" name="especialistas" value="nabu">
+        <label for="nabu">Nabu</label>
+      </div>
+
+      <button type="submit" class="btn-enviar">Enviar</button>
+    </form>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 - Profª Tainá
+</footer>
+
+</body>
+</html>
